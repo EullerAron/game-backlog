@@ -1,0 +1,5 @@
+# Dependencias (nao vao para o repositorio)
+node_modules/
+
+# O build (.millennium/) e versionado de proposito, para o plugin instalar
+# pronto a partir do repositorio. Por isso NAO esta ignorado aqui.

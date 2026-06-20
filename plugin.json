@@ -1,0 +1,9 @@
+{
+    "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+    "name": "game-backlog",
+    "common_name": "Game Backlog - completed / dropped / to play",
+    "description": "Mark each game as completed, dropped, or to play. Marked games get a colored ribbon on their cover and are automatically added to a Steam collection named after the status.",
+    "version": "1.0.0",
+    "useBackend": true,
+    "backendType": "lua"
+}
