@@ -18,6 +18,12 @@ automaticamente nas capas.
 | Zerado         | `COMPLETED`    | Verde    |
 | Dropado        | `DROPPED`      | Vermelho |
 
+## Screenshots
+
+![Faixas de status nas capas da biblioteca](assets/grid.png)
+
+![Painel de status na página do jogo](assets/panel.png)
+
 ---
 
 ## Instalação rápida (para quem só quer usar)

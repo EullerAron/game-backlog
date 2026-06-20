@@ -4,6 +4,8 @@
     "common_name": "Game Backlog - completed / dropped / to play",
     "description": "Mark each game as completed, dropped, or to play. Marked games get a colored ribbon on their cover and are automatically added to a Steam collection named after the status.",
     "version": "1.0.0",
+    "thumbnail": "https://raw.githubusercontent.com/EullerAron/game-backlog/main/assets/thumbnail.png",
+    "splash_image": "https://raw.githubusercontent.com/EullerAron/game-backlog/main/assets/splash.png",
     "useBackend": true,
     "backendType": "lua"
 }
